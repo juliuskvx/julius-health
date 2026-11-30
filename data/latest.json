@@ -3,66 +3,66 @@
   "data_date": "2026-11-30",
   "sleep": {
     "date": "2026-11-30",
-    "score": null,
-    "duration_seconds": null,
-    "deep_seconds": null,
-    "light_seconds": null,
-    "rem_seconds": null,
-    "awake_seconds": null,
+    "score": 77,
+    "duration_seconds": 21360,
+    "deep_seconds": 3960,
+    "light_seconds": 13860,
+    "rem_seconds": 3540,
+    "awake_seconds": 240,
     "stages": [],
-    "source_date": "2026-11-29",
-    "is_stale": true
+    "source_date": "2026-11-30",
+    "is_stale": false
   },
   "hrv": {
     "weekly_avg": 59,
-    "last_night": null,
-    "last_night_5min": null,
+    "last_night": 56,
+    "last_night_5min": 79,
     "status": "BALANCED",
     "source_date": "2026-11-30",
     "is_stale": false
   },
   "body_battery": {
-    "morning": 76,
+    "morning": 77,
     "values": [
-      [
-        1795989600000,
-        9
-      ],
       [
         1795993920000,
         7
       ],
       [
-        1795993920000,
-        null
+        1796011380000,
+        54
       ],
       [
-        1795993920001,
-        null
+        1796011560000,
+        55
       ],
       [
-        1796020560000,
-        76
+        1796019300000,
+        77
       ],
       [
-        1796020920000,
-        75
+        1796033520000,
+        60
+      ],
+      [
+        1796054760000,
+        36
       ]
     ],
     "source_date": "2026-11-30"
   },
   "training_readiness": {
-    "score": 94,
+    "score": 93,
     "level": "HIGH",
-    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
-    "sleep_score": null,
+    "feedback_long": "HIGH_RT_HIGHEST_SS_AVAILABLE_ACWR_POS",
+    "sleep_score": 77,
     "hrv_factor": 100,
-    "recovery_time_factor": 99,
+    "recovery_time_factor": 100,
     "acwr_factor": null,
     "sleep_history_factor": 0
   },
   "stress": {
-    "avg": 27
+    "avg": 23
   },
   "resting_hr": 56.0,
   "vo2_max": null,
