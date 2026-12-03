@@ -1,75 +1,75 @@
 {
-  "sync_date": "2026-12-02",
-  "data_date": "2026-12-02",
+  "sync_date": "2026-12-03",
+  "data_date": "2026-12-03",
   "sleep": {
-    "date": "2026-12-02",
-    "score": 50,
-    "duration_seconds": 21540,
+    "date": "2026-12-03",
+    "score": 83,
+    "duration_seconds": 24420,
     "deep_seconds": 3300,
-    "light_seconds": 16200,
-    "rem_seconds": 2040,
-    "awake_seconds": 5280,
+    "light_seconds": 15720,
+    "rem_seconds": 5400,
+    "awake_seconds": 0,
     "stages": [],
-    "source_date": "2026-12-02",
+    "source_date": "2026-12-03",
     "is_stale": false
   },
   "hrv": {
-    "weekly_avg": 59,
-    "last_night": 54,
-    "last_night_5min": 101,
+    "weekly_avg": 61,
+    "last_night": 63,
+    "last_night_5min": 114,
     "status": "BALANCED",
-    "source_date": "2026-12-02",
+    "source_date": "2026-12-03",
     "is_stale": false
   },
   "body_battery": {
-    "morning": 63,
+    "morning": 94,
     "values": [
       [
-        1796162400000,
-        12
+        1796252940000,
+        13
       ],
       [
-        1796168160000,
-        6
+        1796258880000,
+        25
       ],
       [
-        1796174100000,
-        9
-      ],
-      [
-        1796185440000,
+        1796259060000,
         26
       ],
       [
-        1796185800000,
-        26
-      ],
-      [
-        1796196600000,
+        1796268780000,
         63
+      ],
+      [
+        1796269320000,
+        64
+      ],
+      [
+        1796278680000,
+        94
       ]
     ],
-    "source_date": "2026-12-02"
+    "source_date": "2026-12-03"
   },
   "training_readiness": {
-    "score": 56,
-    "level": "MODERATE",
-    "feedback_long": "MOD_RT_MOD_OR_LOW_SS_POOR",
-    "sleep_score": 50,
-    "hrv_factor": 100,
-    "recovery_time_factor": 96,
+    "score": 81,
+    "level": "HIGH",
+    "feedback_long": "HIGH_RT_HIGHEST_SS_AVAILABLE",
+    "sleep_score": 83,
+    "hrv_factor": 98,
+    "recovery_time_factor": 100,
     "acwr_factor": null,
-    "sleep_history_factor": 77
+    "sleep_history_factor": 43
   },
   "stress": {
-    "avg": 34
+    "avg": 13
   },
-  "resting_hr": 52.0,
+  "resting_hr": 48.0,
   "vo2_max": null,
-  "steps": 10555,
-  "active_calories": 860.0,
-  "total_calories": 3297.0,
-  "spo2_avg": 95.0,
+  "steps": 3089,
+  "active_calories": 388.0,
+  "total_calories": 2825.0,
+  "spo2_avg": 96.0,
   "last_activity": {},
   "activities": []
 }
