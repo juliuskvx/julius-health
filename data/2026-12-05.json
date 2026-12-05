@@ -1,0 +1,75 @@
+{
+  "sync_date": "2026-12-05",
+  "data_date": "2026-12-05",
+  "sleep": {
+    "date": "2026-12-05",
+    "score": null,
+    "duration_seconds": null,
+    "deep_seconds": null,
+    "light_seconds": null,
+    "rem_seconds": null,
+    "awake_seconds": null,
+    "stages": [],
+    "source_date": "2026-12-04",
+    "is_stale": true
+  },
+  "hrv": {
+    "weekly_avg": 61,
+    "last_night": null,
+    "last_night_5min": null,
+    "status": "BALANCED",
+    "source_date": "2026-12-04",
+    "is_stale": true
+  },
+  "body_battery": {
+    "morning": 5,
+    "values": [
+      [
+        1796421600000,
+        5
+      ],
+      [
+        1796421600000,
+        5
+      ],
+      [
+        1796423220000,
+        5
+      ],
+      [
+        1796423220000,
+        5
+      ],
+      [
+        1796424840000,
+        5
+      ],
+      [
+        1796424840000,
+        5
+      ]
+    ],
+    "source_date": "2026-12-05"
+  },
+  "training_readiness": {
+    "score": 88,
+    "level": "HIGH",
+    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
+    "sleep_score": null,
+    "hrv_factor": 98,
+    "recovery_time_factor": 96,
+    "acwr_factor": null,
+    "sleep_history_factor": 76
+  },
+  "stress": {
+    "avg": 86
+  },
+  "resting_hr": 58.0,
+  "vo2_max": null,
+  "steps": 3353,
+  "active_calories": 318.0,
+  "total_calories": 2755.0,
+  "spo2_avg": 95.4,
+  "last_activity": {},
+  "activities": []
+}
