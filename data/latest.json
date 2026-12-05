@@ -1,16 +1,16 @@
 {
-  "sync_date": "2026-12-04",
-  "data_date": "2026-12-04",
+  "sync_date": "2026-12-05",
+  "data_date": "2026-12-05",
   "sleep": {
-    "date": "2026-12-04",
-    "score": 83,
-    "duration_seconds": 24420,
-    "deep_seconds": 3300,
-    "light_seconds": 15720,
-    "rem_seconds": 5400,
-    "awake_seconds": 0,
+    "date": "2026-12-05",
+    "score": null,
+    "duration_seconds": null,
+    "deep_seconds": null,
+    "light_seconds": null,
+    "rem_seconds": null,
+    "awake_seconds": null,
     "stages": [],
-    "source_date": "2026-12-03",
+    "source_date": "2026-12-04",
     "is_stale": true
   },
   "hrv": {
@@ -19,56 +19,56 @@
     "last_night_5min": null,
     "status": "BALANCED",
     "source_date": "2026-12-04",
-    "is_stale": false
+    "is_stale": true
   },
   "body_battery": {
     "morning": 5,
     "values": [
       [
-        1796335200000,
+        1796421600000,
         5
       ],
       [
-        1796335200000,
+        1796421600000,
         5
       ],
       [
-        1796335200000,
-        null
+        1796423220000,
+        5
       ],
       [
-        1796335200001,
-        null
+        1796423220000,
+        5
       ],
       [
-        1796335200002,
-        null
+        1796424840000,
+        5
       ],
       [
-        1796335200003,
-        null
+        1796424840000,
+        5
       ]
     ],
-    "source_date": "2026-12-04"
+    "source_date": "2026-12-05"
   },
   "training_readiness": {
-    "score": 86,
+    "score": 88,
     "level": "HIGH",
-    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN",
+    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
     "sleep_score": null,
     "hrv_factor": 98,
-    "recovery_time_factor": 100,
+    "recovery_time_factor": 96,
     "acwr_factor": null,
-    "sleep_history_factor": 58
+    "sleep_history_factor": 76
   },
   "stress": {
-    "avg": 63
+    "avg": 86
   },
-  "resting_hr": 57.0,
+  "resting_hr": 58.0,
   "vo2_max": null,
-  "steps": 8225,
-  "active_calories": 715.0,
-  "total_calories": 3152.0,
+  "steps": 3353,
+  "active_calories": 318.0,
+  "total_calories": 2755.0,
   "spo2_avg": 95.4,
   "last_activity": {},
   "activities": []
