@@ -18,8 +18,8 @@
     "last_night": null,
     "last_night_5min": null,
     "status": "BALANCED",
-    "source_date": "2026-12-04",
-    "is_stale": true
+    "source_date": "2026-12-05",
+    "is_stale": false
   },
   "body_battery": {
     "morning": 5,
@@ -33,42 +33,42 @@
         5
       ],
       [
-        1796423220000,
-        5
+        1796421600000,
+        null
       ],
       [
-        1796423220000,
-        5
+        1796421600001,
+        null
       ],
       [
-        1796424840000,
-        5
+        1796421600002,
+        null
       ],
       [
-        1796424840000,
-        5
+        1796421600003,
+        null
       ]
     ],
     "source_date": "2026-12-05"
   },
   "training_readiness": {
-    "score": 88,
+    "score": 90,
     "level": "HIGH",
     "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
     "sleep_score": null,
     "hrv_factor": 98,
-    "recovery_time_factor": 96,
+    "recovery_time_factor": 100,
     "acwr_factor": null,
     "sleep_history_factor": 76
   },
   "stress": {
-    "avg": 86
+    "avg": 89
   },
   "resting_hr": 58.0,
   "vo2_max": null,
-  "steps": 3353,
-  "active_calories": 318.0,
-  "total_calories": 2755.0,
+  "steps": 3913,
+  "active_calories": 645.0,
+  "total_calories": 3082.0,
   "spo2_avg": 95.4,
   "last_activity": {},
   "activities": []
