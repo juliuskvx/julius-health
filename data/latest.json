@@ -33,20 +33,20 @@
         null
       ],
       [
-        1796680800002,
-        null
-      ],
-      [
-        1796680800003,
-        null
-      ],
-      [
         1796711580000,
         78
       ],
       [
-        1796711580000,
-        78
+        1796724540000,
+        60
+      ],
+      [
+        1796725080000,
+        59
+      ],
+      [
+        1796746140000,
+        34
       ]
     ],
     "source_date": "2026-12-08"
@@ -62,14 +62,14 @@
     "sleep_history_factor": 55
   },
   "stress": {
-    "avg": 23
+    "avg": 42
   },
-  "resting_hr": 98.0,
+  "resting_hr": 57.0,
   "vo2_max": null,
   "steps": 5470,
   "active_calories": 203.0,
   "total_calories": 2640.0,
-  "spo2_avg": 95.5,
+  "spo2_avg": 97.0,
   "last_activity": {},
   "activities": []
 }
