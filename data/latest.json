@@ -22,54 +22,80 @@
     "is_stale": false
   },
   "body_battery": {
-    "morning": null,
+    "morning": 62,
     "values": [
       [
-        1796774400001,
-        null
+        1796767200000,
+        19
       ],
       [
-        1796774400002,
-        null
+        1796772240000,
+        27
       ],
       [
-        1796774400003,
-        null
+        1796809140000,
+        62
       ],
       [
-        1796774400004,
-        null
+        1796813640000,
+        52
       ],
       [
-        1796774400005,
-        null
+        1796814000000,
+        51
       ],
       [
-        1796774400006,
-        null
+        1796836680000,
+        17
       ]
     ],
     "source_date": "2026-12-09"
   },
   "training_readiness": {
-    "score": 89,
-    "level": "HIGH",
-    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN_ACWR_POS",
+    "score": 1,
+    "level": "POOR",
+    "feedback_long": "POOR_RT_HIGH_SS_UNKNOWN",
     "sleep_score": null,
     "hrv_factor": 0,
-    "recovery_time_factor": 99,
+    "recovery_time_factor": 10,
     "acwr_factor": null,
     "sleep_history_factor": 55
   },
   "stress": {
-    "avg": 42
+    "avg": 46
   },
-  "resting_hr": 57.0,
+  "resting_hr": 58.0,
   "vo2_max": null,
   "steps": 5531,
   "active_calories": 372.0,
   "total_calories": 2809.0,
-  "spo2_avg": 95.75,
-  "last_activity": {},
-  "activities": []
+  "spo2_avg": 95.0,
+  "last_activity": {
+    "type": "hiit",
+    "name": "HIIT",
+    "start_time": "2026-12-09 19:00:26",
+    "duration_seconds": 3726.487060546875,
+    "distance_meters": 0.0,
+    "avg_hr": 167.0,
+    "max_hr": 194.0,
+    "calories": 968.0,
+    "training_load": 279.90667724609375,
+    "avg_pace": 0.0,
+    "hr_zones": []
+  },
+  "activities": [
+    {
+      "type": "hiit",
+      "name": "HIIT",
+      "start_time": "2026-12-09 19:00:26",
+      "duration_seconds": 3726.487060546875,
+      "distance_meters": 0.0,
+      "avg_hr": 167.0,
+      "max_hr": 194.0,
+      "calories": 968.0,
+      "training_load": 279.90667724609375,
+      "avg_pace": 0.0,
+      "hr_zones": []
+    }
+  ]
 }
