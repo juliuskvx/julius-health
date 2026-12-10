@@ -29,40 +29,40 @@
         5
       ],
       [
-        1796865300000,
-        29
-      ],
-      [
-        1796865660000,
-        29
-      ],
-      [
-        1796877360000,
-        66
-      ],
-      [
-        1796877720000,
-        67
+        1796880420000,
+        74
       ],
       [
         1796882940000,
         79
+      ],
+      [
+        1796906700000,
+        50
+      ],
+      [
+        1796907600000,
+        50
+      ],
+      [
+        1796931360000,
+        21
       ]
     ],
     "source_date": "2026-12-10"
   },
   "training_readiness": {
-    "score": 10,
-    "level": "POOR",
-    "feedback_long": "POOR_RT_HIGH_SS_GOOD_OR_MOD",
+    "score": 26,
+    "level": "LOW",
+    "feedback_long": "LOW_RT_HIGH_SS_GOOD_OR_MOD",
     "sleep_score": 91,
     "hrv_factor": 0,
-    "recovery_time_factor": 21,
+    "recovery_time_factor": 30,
     "acwr_factor": null,
     "sleep_history_factor": 0
   },
   "stress": {
-    "avg": 17
+    "avg": 24
   },
   "resting_hr": 50.0,
   "vo2_max": null,
