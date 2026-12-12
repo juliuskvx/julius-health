@@ -1,8 +1,8 @@
 {
-  "sync_date": "2026-12-11",
-  "data_date": "2026-12-11",
+  "sync_date": "2026-12-12",
+  "data_date": "2026-12-12",
   "sleep": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "score": 85,
     "duration_seconds": 25020,
     "deep_seconds": 2700,
@@ -11,7 +11,7 @@
     "awake_seconds": 0,
     "stages": [],
     "source_date": "2026-12-11",
-    "is_stale": false
+    "is_stale": true
   },
   "hrv": {
     "weekly_avg": null,
@@ -19,57 +19,57 @@
     "last_night_5min": 80,
     "status": "NONE",
     "source_date": "2026-12-11",
-    "is_stale": false
+    "is_stale": true
   },
   "body_battery": {
-    "morning": 80,
+    "morning": 67,
     "values": [
       [
-        1796944860000,
+        1797026400000,
+        5
+      ],
+      [
+        1797037200000,
         8
       ],
       [
-        1796968620000,
-        74
+        1797037920000,
+        9
       ],
       [
-        1796973300000,
-        80
+        1797049080000,
+        36
       ],
       [
-        1796997420000,
-        42
+        1797049440000,
+        37
       ],
       [
-        1796997600000,
-        42
-      ],
-      [
-        1797025500000,
-        6
+        1797060420000,
+        67
       ]
     ],
-    "source_date": "2026-12-11"
+    "source_date": "2026-12-12"
   },
   "training_readiness": {
-    "score": 40,
+    "score": 47,
     "level": "LOW",
-    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_GOOD_ACWR_NEG",
-    "sleep_score": 85,
+    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_UNKNOWN_ACWR_NEG",
+    "sleep_score": null,
     "hrv_factor": 0,
-    "recovery_time_factor": 44,
+    "recovery_time_factor": 81,
     "acwr_factor": null,
-    "sleep_history_factor": 91
+    "sleep_history_factor": 84
   },
   "stress": {
-    "avg": 38
+    "avg": 23
   },
-  "resting_hr": 54.0,
+  "resting_hr": 52.0,
   "vo2_max": null,
-  "steps": 16421,
-  "active_calories": 805.0,
-  "total_calories": 3242.0,
-  "spo2_avg": 96.0,
+  "steps": 9406,
+  "active_calories": 707.0,
+  "total_calories": 3144.0,
+  "spo2_avg": 97.0,
   "last_activity": {},
   "activities": []
 }
