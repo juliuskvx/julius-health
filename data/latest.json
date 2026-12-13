@@ -3,50 +3,50 @@
   "data_date": "2026-12-13",
   "sleep": {
     "date": "2026-12-13",
-    "score": 91,
-    "duration_seconds": 28140,
-    "deep_seconds": 3660,
-    "light_seconds": 16800,
-    "rem_seconds": 7680,
-    "awake_seconds": 60,
+    "score": 77,
+    "duration_seconds": 26880,
+    "deep_seconds": 1320,
+    "light_seconds": 19800,
+    "rem_seconds": 5760,
+    "awake_seconds": 660,
     "stages": [],
-    "source_date": "2026-12-12",
-    "is_stale": true
+    "source_date": "2026-12-13",
+    "is_stale": false
   },
   "hrv": {
-    "weekly_avg": 58,
-    "last_night": 52,
-    "last_night_5min": 79,
+    "weekly_avg": 55,
+    "last_night": 47,
+    "last_night_5min": 76,
     "status": "BALANCED",
-    "source_date": "2026-12-12",
-    "is_stale": true
+    "source_date": "2026-12-13",
+    "is_stale": false
   },
   "body_battery": {
-    "morning": null,
+    "morning": 51,
     "values": [
       [
-        1797120000001,
-        null
+        1797112800000,
+        5
       ],
       [
-        1797120000002,
-        null
+        1797136740000,
+        29
       ],
       [
-        1797120000003,
-        null
+        1797137460000,
+        30
       ],
       [
-        1797120000004,
-        null
+        1797150600000,
+        51
       ],
       [
-        1797120000005,
-        null
+        1797162120000,
+        40
       ],
       [
-        1797120000006,
-        null
+        1797184800000,
+        16
       ]
     ],
     "source_date": "2026-12-13"
@@ -55,21 +55,21 @@
     "score": 1,
     "level": "POOR",
     "feedback_long": "POOR_RT_HIGH_SS_GOOD_OR_MOD",
-    "sleep_score": 91,
-    "hrv_factor": 100,
-    "recovery_time_factor": 10,
+    "sleep_score": 77,
+    "hrv_factor": 93,
+    "recovery_time_factor": 20,
     "acwr_factor": null,
-    "sleep_history_factor": 84
+    "sleep_history_factor": 88
   },
   "stress": {
-    "avg": null
+    "avg": 42
   },
-  "resting_hr": 52.0,
+  "resting_hr": 58.0,
   "vo2_max": null,
-  "steps": 9842,
-  "active_calories": 1385.0,
-  "total_calories": 3822.0,
-  "spo2_avg": null,
+  "steps": 11481,
+  "active_calories": 2178.0,
+  "total_calories": 4615.0,
+  "spo2_avg": 96.0,
   "last_activity": {
     "type": "hiit",
     "name": "HIIT",
