@@ -3,73 +3,73 @@
   "data_date": "2026-12-15",
   "sleep": {
     "date": "2026-12-15",
-    "score": 73,
-    "duration_seconds": 23220,
-    "deep_seconds": 1980,
-    "light_seconds": 16500,
-    "rem_seconds": 4740,
-    "awake_seconds": 900,
+    "score": 81,
+    "duration_seconds": 32160,
+    "deep_seconds": 3060,
+    "light_seconds": 20820,
+    "rem_seconds": 8280,
+    "awake_seconds": 2880,
     "stages": [],
-    "source_date": "2026-12-14",
-    "is_stale": true
+    "source_date": "2026-12-15",
+    "is_stale": false
   },
   "hrv": {
-    "weekly_avg": 52,
-    "last_night": 52,
-    "last_night_5min": 77,
+    "weekly_avg": 53,
+    "last_night": 56,
+    "last_night_5min": 84,
     "status": "BALANCED",
-    "source_date": "2026-12-14",
-    "is_stale": true
+    "source_date": "2026-12-15",
+    "is_stale": false
   },
   "body_battery": {
-    "morning": null,
+    "morning": 99,
     "values": [
       [
-        1797292800001,
-        null
+        1797285600000,
+        40
       ],
       [
-        1797292800002,
-        null
+        1797296220000,
+        65
       ],
       [
-        1797292800003,
-        null
+        1797296400000,
+        65
       ],
       [
-        1797292800004,
-        null
+        1797306840000,
+        89
       ],
       [
-        1797292800005,
-        null
+        1797307200000,
+        89
       ],
       [
-        1797292800006,
-        null
+        1797313500000,
+        99
       ]
     ],
     "source_date": "2026-12-15"
   },
   "training_readiness": {
-    "score": 28,
+    "score": 43,
     "level": "LOW",
-    "feedback_long": "LOW_NAP",
-    "sleep_score": 73,
-    "hrv_factor": 70,
-    "recovery_time_factor": 54,
+    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_GOOD_ACWR_NEG",
+    "sleep_score": 81,
+    "hrv_factor": 75,
+    "recovery_time_factor": 77,
     "acwr_factor": null,
-    "sleep_history_factor": 73
+    "sleep_history_factor": 61
   },
   "stress": {
-    "avg": null
+    "avg": 14
   },
-  "resting_hr": 56.0,
+  "resting_hr": 49.0,
   "vo2_max": null,
   "steps": 2855,
   "active_calories": 175.0,
   "total_calories": 2612.0,
-  "spo2_avg": null,
+  "spo2_avg": 98.0,
   "last_activity": {},
   "activities": []
 }
