@@ -3,15 +3,15 @@
   "data_date": "2026-12-16",
   "sleep": {
     "date": "2026-12-16",
-    "score": 81,
-    "duration_seconds": 32160,
-    "deep_seconds": 3060,
-    "light_seconds": 20820,
-    "rem_seconds": 8280,
-    "awake_seconds": 2880,
+    "score": 97,
+    "duration_seconds": 27660,
+    "deep_seconds": 4680,
+    "light_seconds": 15420,
+    "rem_seconds": 7560,
+    "awake_seconds": 0,
     "stages": [],
-    "source_date": "2026-12-15",
-    "is_stale": true
+    "source_date": "2026-12-16",
+    "is_stale": false
   },
   "hrv": {
     "weekly_avg": 53,
@@ -29,24 +29,24 @@
         28
       ],
       [
-        1797382260000,
-        49
+        1797390180000,
+        75
       ],
       [
-        1797382440000,
-        50
-      ],
-      [
-        1797392340000,
-        82
-      ],
-      [
-        1797392880000,
-        82
+        1797390360000,
+        76
       ],
       [
         1797401160000,
         99
+      ],
+      [
+        1797408720000,
+        87
+      ],
+      [
+        1797425640000,
+        60
       ]
     ],
     "source_date": "2026-12-16"
@@ -62,7 +62,7 @@
     "sleep_history_factor": 67
   },
   "stress": {
-    "avg": 12
+    "avg": 20
   },
   "resting_hr": 50.0,
   "vo2_max": null,
