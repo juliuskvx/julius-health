@@ -15,8 +15,8 @@
   },
   "hrv": {
     "weekly_avg": 54,
-    "last_night": null,
-    "last_night_5min": null,
+    "last_night": 55,
+    "last_night_5min": 76,
     "status": "BALANCED",
     "source_date": "2026-12-17",
     "is_stale": false
