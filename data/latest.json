@@ -1,8 +1,8 @@
 {
-  "sync_date": "2026-12-16",
-  "data_date": "2026-12-16",
+  "sync_date": "2026-12-17",
+  "data_date": "2026-12-17",
   "sleep": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "score": 97,
     "duration_seconds": 27660,
     "deep_seconds": 4680,
@@ -11,65 +11,104 @@
     "awake_seconds": 0,
     "stages": [],
     "source_date": "2026-12-16",
-    "is_stale": false
+    "is_stale": true
   },
   "hrv": {
-    "weekly_avg": 53,
-    "last_night": 56,
-    "last_night_5min": 89,
+    "weekly_avg": 54,
+    "last_night": null,
+    "last_night_5min": null,
     "status": "BALANCED",
-    "source_date": "2026-12-16",
+    "source_date": "2026-12-17",
     "is_stale": false
   },
   "body_battery": {
-    "morning": 99,
+    "morning": 93,
     "values": [
       [
-        1797372000000,
-        28
+        1797458400000,
+        24
       ],
       [
-        1797390180000,
-        75
+        1797470280000,
+        45
       ],
       [
-        1797390360000,
-        76
+        1797470460000,
+        45
       ],
       [
-        1797401160000,
-        99
+        1797481980000,
+        77
       ],
       [
-        1797408720000,
-        87
+        1797482520000,
+        77
       ],
       [
-        1797425640000,
-        60
+        1797492600000,
+        93
       ]
     ],
-    "source_date": "2026-12-16"
+    "source_date": "2026-12-17"
   },
   "training_readiness": {
-    "score": 70,
-    "level": "MODERATE",
-    "feedback_long": "MOD_RT_LOW_SS_GOOD_ACWR_NEG",
-    "sleep_score": 97,
-    "hrv_factor": 78,
-    "recovery_time_factor": 100,
+    "score": 4,
+    "level": "POOR",
+    "feedback_long": "POOR_RT_HIGH_SS_UNKNOWN",
+    "sleep_score": null,
+    "hrv_factor": 81,
+    "recovery_time_factor": 18,
     "acwr_factor": null,
-    "sleep_history_factor": 67
+    "sleep_history_factor": 91
   },
   "stress": {
-    "avg": 20
+    "avg": 15
   },
-  "resting_hr": 50.0,
+  "resting_hr": 53.0,
   "vo2_max": null,
-  "steps": 9012,
-  "active_calories": 411.0,
-  "total_calories": 2848.0,
-  "spo2_avg": 97.0,
-  "last_activity": {},
-  "activities": []
+  "steps": 8759,
+  "active_calories": 1018.0,
+  "total_calories": 3455.0,
+  "spo2_avg": 96.0,
+  "last_activity": {
+    "type": "hiit",
+    "name": "HIIT",
+    "start_time": "2026-12-16 23:56:27",
+    "duration_seconds": 2.2869999408721924,
+    "distance_meters": 0.0,
+    "avg_hr": 62.0,
+    "max_hr": 62.0,
+    "calories": 0.0,
+    "training_load": null,
+    "avg_pace": 0.0,
+    "hr_zones": []
+  },
+  "activities": [
+    {
+      "type": "hiit",
+      "name": "HIIT",
+      "start_time": "2026-12-16 23:56:27",
+      "duration_seconds": 2.2869999408721924,
+      "distance_meters": 0.0,
+      "avg_hr": 62.0,
+      "max_hr": 62.0,
+      "calories": 0.0,
+      "training_load": null,
+      "avg_pace": 0.0,
+      "hr_zones": []
+    },
+    {
+      "type": "hiit",
+      "name": "HIIT",
+      "start_time": "2026-12-16 19:01:08",
+      "duration_seconds": 3747.305908203125,
+      "distance_meters": 0.0,
+      "avg_hr": 161.0,
+      "max_hr": 197.0,
+      "calories": 893.0,
+      "training_load": 269.10955810546875,
+      "avg_pace": 0.0,
+      "hr_zones": []
+    }
+  ]
 }
