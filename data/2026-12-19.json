@@ -15,38 +15,38 @@
   },
   "hrv": {
     "weekly_avg": 53,
-    "last_night": 53,
-    "last_night_5min": 75,
+    "last_night": null,
+    "last_night_5min": null,
     "status": "UNBALANCED",
-    "source_date": "2026-12-18",
-    "is_stale": true
+    "source_date": "2026-12-19",
+    "is_stale": false
   },
   "body_battery": {
-    "morning": 16,
+    "morning": 60,
     "values": [
-      [
-        1797631200000,
-        16
-      ],
-      [
-        1797633540000,
-        13
-      ],
-      [
-        1797633720000,
-        13
-      ],
-      [
-        1797635160000,
-        12
-      ],
-      [
-        1797636240000,
-        12
-      ],
       [
         1797637500000,
         11
+      ],
+      [
+        1797643620000,
+        17
+      ],
+      [
+        1797644160000,
+        17
+      ],
+      [
+        1797656400000,
+        50
+      ],
+      [
+        1797657120000,
+        51
+      ],
+      [
+        1797660900000,
+        60
       ]
     ],
     "source_date": "2026-12-19"
@@ -62,9 +62,9 @@
     "sleep_history_factor": 74
   },
   "stress": {
-    "avg": 57
+    "avg": 29
   },
-  "resting_hr": 57.0,
+  "resting_hr": 54.0,
   "vo2_max": null,
   "steps": 15331,
   "active_calories": 1527.0,
