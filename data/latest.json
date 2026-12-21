@@ -1,75 +1,75 @@
 {
-  "sync_date": "2026-12-20",
-  "data_date": "2026-12-20",
+  "sync_date": "2026-12-21",
+  "data_date": "2026-12-21",
   "sleep": {
-    "date": "2026-12-20",
-    "score": 93,
-    "duration_seconds": 26460,
-    "deep_seconds": 4440,
-    "light_seconds": 15180,
-    "rem_seconds": 6840,
+    "date": "2026-12-21",
+    "score": 79,
+    "duration_seconds": 22920,
+    "deep_seconds": 2640,
+    "light_seconds": 12240,
+    "rem_seconds": 8040,
     "awake_seconds": 60,
     "stages": [],
-    "source_date": "2026-12-20",
+    "source_date": "2026-12-21",
     "is_stale": false
   },
   "hrv": {
-    "weekly_avg": 54,
-    "last_night": 55,
-    "last_night_5min": 69,
+    "weekly_avg": 55,
+    "last_night": 58,
+    "last_night_5min": 73,
     "status": "BALANCED",
-    "source_date": "2026-12-20",
+    "source_date": "2026-12-21",
     "is_stale": false
   },
   "body_battery": {
-    "morning": 85,
+    "morning": 99,
     "values": [
       [
-        1797725160000,
-        6
+        1797804000000,
+        35
       ],
       [
-        1797732540000,
-        16
+        1797814080000,
+        58
       ],
       [
-        1797733080000,
-        17
+        1797814440000,
+        59
       ],
       [
-        1797748200000,
-        70
+        1797824520000,
+        88
       ],
       [
-        1797755220000,
-        85
+        1797824880000,
+        88
       ],
       [
-        1797762600000,
-        64
+        1797832080000,
+        99
       ]
     ],
-    "source_date": "2026-12-20"
+    "source_date": "2026-12-21"
   },
   "training_readiness": {
-    "score": 6,
-    "level": "POOR",
-    "feedback_long": "POOR_RT_HIGH_SS_GOOD_OR_MOD",
-    "sleep_score": 93,
-    "hrv_factor": 83,
-    "recovery_time_factor": 23,
+    "score": 45,
+    "level": "LOW",
+    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_MOD",
+    "sleep_score": 79,
+    "hrv_factor": 93,
+    "recovery_time_factor": 43,
     "acwr_factor": null,
-    "sleep_history_factor": 70
+    "sleep_history_factor": 93
   },
   "stress": {
-    "avg": 21
+    "avg": 10
   },
-  "resting_hr": 51.0,
+  "resting_hr": 50.0,
   "vo2_max": null,
-  "steps": 2849,
-  "active_calories": 223.0,
-  "total_calories": 2660.0,
-  "spo2_avg": 97.0,
+  "steps": 17609,
+  "active_calories": 1434.0,
+  "total_calories": 3871.0,
+  "spo2_avg": 95.0,
   "last_activity": {
     "type": "hiit",
     "name": "HIIT",
