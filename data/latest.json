@@ -22,7 +22,7 @@
     "is_stale": false
   },
   "body_battery": {
-    "morning": 24,
+    "morning": 54,
     "values": [
       [
         1798063560000,
@@ -41,35 +41,61 @@
         null
       ],
       [
-        1798063560002,
-        null
+        1798109100000,
+        54
       ],
       [
-        1798063560003,
-        null
+        1798111800000,
+        45
       ]
     ],
     "source_date": "2026-12-24"
   },
   "training_readiness": {
-    "score": 63,
-    "level": "MODERATE",
-    "feedback_long": "MOD_RT_LOW_SS_UNKNOWN_ACWR_NEG",
+    "score": 46,
+    "level": "LOW",
+    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_UNKNOWN_ACWR_NEG",
     "sleep_score": null,
     "hrv_factor": 88,
-    "recovery_time_factor": 99,
+    "recovery_time_factor": 62,
     "acwr_factor": null,
     "sleep_history_factor": 84
   },
   "stress": {
     "avg": 26
   },
-  "resting_hr": 51.0,
+  "resting_hr": 55.0,
   "vo2_max": null,
   "steps": 4990,
   "active_calories": 216.0,
   "total_calories": 2653.0,
   "spo2_avg": 96.0,
-  "last_activity": {},
-  "activities": []
+  "last_activity": {
+    "type": "running",
+    "name": "Palanga Running",
+    "start_time": "2026-12-24 12:51:57",
+    "duration_seconds": 2263.865966796875,
+    "distance_meters": 6174.31982421875,
+    "avg_hr": 153.0,
+    "max_hr": 180.0,
+    "calories": 583.0,
+    "training_load": 102.65101623535156,
+    "avg_pace": 2.726999998092651,
+    "hr_zones": []
+  },
+  "activities": [
+    {
+      "type": "running",
+      "name": "Palanga Running",
+      "start_time": "2026-12-24 12:51:57",
+      "duration_seconds": 2263.865966796875,
+      "distance_meters": 6174.31982421875,
+      "avg_hr": 153.0,
+      "max_hr": 180.0,
+      "calories": 583.0,
+      "training_load": 102.65101623535156,
+      "avg_pace": 2.726999998092651,
+      "hr_zones": []
+    }
+  ]
 }
