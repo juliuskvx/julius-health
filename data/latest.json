@@ -1,16 +1,16 @@
 {
-  "sync_date": "2026-12-24",
-  "data_date": "2026-12-24",
+  "sync_date": "2026-12-25",
+  "data_date": "2026-12-25",
   "sleep": {
-    "date": "2026-12-24",
-    "score": 89,
-    "duration_seconds": 28560,
-    "deep_seconds": 2820,
-    "light_seconds": 19320,
-    "rem_seconds": 6420,
-    "awake_seconds": 120,
+    "date": "2026-12-25",
+    "score": null,
+    "duration_seconds": null,
+    "deep_seconds": null,
+    "light_seconds": null,
+    "rem_seconds": null,
+    "awake_seconds": null,
     "stages": [],
-    "source_date": "2026-12-23",
+    "source_date": "2026-12-24",
     "is_stale": true
   },
   "hrv": {
@@ -19,37 +19,37 @@
     "last_night_5min": null,
     "status": "BALANCED",
     "source_date": "2026-12-24",
-    "is_stale": false
+    "is_stale": true
   },
   "body_battery": {
-    "morning": 54,
+    "morning": null,
     "values": [
       [
-        1798063560000,
-        24
-      ],
-      [
-        1798063560000,
-        24
-      ],
-      [
-        1798063560000,
+        1798156800001,
         null
       ],
       [
-        1798063560001,
+        1798156800002,
         null
       ],
       [
-        1798109100000,
-        54
+        1798156800003,
+        null
       ],
       [
-        1798111800000,
-        45
+        1798156800004,
+        null
+      ],
+      [
+        1798156800005,
+        null
+      ],
+      [
+        1798156800006,
+        null
       ]
     ],
-    "source_date": "2026-12-24"
+    "source_date": "2026-12-25"
   },
   "training_readiness": {
     "score": 46,
@@ -62,14 +62,14 @@
     "sleep_history_factor": 84
   },
   "stress": {
-    "avg": 26
+    "avg": null
   },
   "resting_hr": 55.0,
-  "vo2_max": null,
-  "steps": 4990,
-  "active_calories": 216.0,
-  "total_calories": 2653.0,
-  "spo2_avg": 96.0,
+  "vo2_max": 46.4,
+  "steps": 6736,
+  "active_calories": 609.0,
+  "total_calories": 2099.0,
+  "spo2_avg": null,
   "last_activity": {
     "type": "running",
     "name": "Palanga Running",
