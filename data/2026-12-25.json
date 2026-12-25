@@ -1,0 +1,101 @@
+{
+  "sync_date": "2026-12-25",
+  "data_date": "2026-12-25",
+  "sleep": {
+    "date": "2026-12-25",
+    "score": null,
+    "duration_seconds": null,
+    "deep_seconds": null,
+    "light_seconds": null,
+    "rem_seconds": null,
+    "awake_seconds": null,
+    "stages": [],
+    "source_date": "2026-12-24",
+    "is_stale": true
+  },
+  "hrv": {
+    "weekly_avg": 55,
+    "last_night": null,
+    "last_night_5min": null,
+    "status": "BALANCED",
+    "source_date": "2026-12-24",
+    "is_stale": true
+  },
+  "body_battery": {
+    "morning": null,
+    "values": [
+      [
+        1798156800001,
+        null
+      ],
+      [
+        1798156800002,
+        null
+      ],
+      [
+        1798156800003,
+        null
+      ],
+      [
+        1798156800004,
+        null
+      ],
+      [
+        1798156800005,
+        null
+      ],
+      [
+        1798156800006,
+        null
+      ]
+    ],
+    "source_date": "2026-12-25"
+  },
+  "training_readiness": {
+    "score": 46,
+    "level": "LOW",
+    "feedback_long": "LOW_RT_MOD_OR_LOW_SS_UNKNOWN_ACWR_NEG",
+    "sleep_score": null,
+    "hrv_factor": 88,
+    "recovery_time_factor": 62,
+    "acwr_factor": null,
+    "sleep_history_factor": 84
+  },
+  "stress": {
+    "avg": null
+  },
+  "resting_hr": 55.0,
+  "vo2_max": 46.4,
+  "steps": 6736,
+  "active_calories": 609.0,
+  "total_calories": 2099.0,
+  "spo2_avg": null,
+  "last_activity": {
+    "type": "running",
+    "name": "Palanga Running",
+    "start_time": "2026-12-24 12:51:57",
+    "duration_seconds": 2263.865966796875,
+    "distance_meters": 6174.31982421875,
+    "avg_hr": 153.0,
+    "max_hr": 180.0,
+    "calories": 583.0,
+    "training_load": 102.65101623535156,
+    "avg_pace": 2.726999998092651,
+    "hr_zones": []
+  },
+  "activities": [
+    {
+      "type": "running",
+      "name": "Palanga Running",
+      "start_time": "2026-12-24 12:51:57",
+      "duration_seconds": 2263.865966796875,
+      "distance_meters": 6174.31982421875,
+      "avg_hr": 153.0,
+      "max_hr": 180.0,
+      "calories": 583.0,
+      "training_load": 102.65101623535156,
+      "avg_pace": 2.726999998092651,
+      "hr_zones": []
+    }
+  ]
+}
