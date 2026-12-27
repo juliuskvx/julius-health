@@ -1,8 +1,8 @@
 {
-  "sync_date": "2026-12-26",
-  "data_date": "2026-12-26",
+  "sync_date": "2026-12-27",
+  "data_date": "2026-12-27",
   "sleep": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "score": null,
     "duration_seconds": null,
     "deep_seconds": null,
@@ -10,7 +10,7 @@
     "rem_seconds": null,
     "awake_seconds": null,
     "stages": [],
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "is_stale": true
   },
   "hrv": {
@@ -25,31 +25,31 @@
     "morning": null,
     "values": [
       [
-        1798243200001,
+        1798329600001,
         null
       ],
       [
-        1798243200002,
+        1798329600002,
         null
       ],
       [
-        1798243200003,
+        1798329600003,
         null
       ],
       [
-        1798243200004,
+        1798329600004,
         null
       ],
       [
-        1798243200005,
+        1798329600005,
         null
       ],
       [
-        1798243200006,
+        1798329600006,
         null
       ]
     ],
-    "source_date": "2026-12-26"
+    "source_date": "2026-12-27"
   },
   "training_readiness": {
     "score": null,
