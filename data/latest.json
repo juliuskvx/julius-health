@@ -1,75 +1,101 @@
 {
-  "sync_date": "2026-12-30",
-  "data_date": "2026-12-30",
+  "sync_date": "2026-12-31",
+  "data_date": "2026-12-31",
   "sleep": {
-    "date": "2026-12-30",
-    "score": 88,
-    "duration_seconds": 29220,
-    "deep_seconds": 3180,
-    "light_seconds": 19380,
-    "rem_seconds": 6660,
-    "awake_seconds": 1440,
+    "date": "2026-12-31",
+    "score": 77,
+    "duration_seconds": 21960,
+    "deep_seconds": 2400,
+    "light_seconds": 14820,
+    "rem_seconds": 4740,
+    "awake_seconds": 600,
     "stages": [],
-    "source_date": "2026-12-29",
-    "is_stale": true
+    "source_date": "2026-12-31",
+    "is_stale": false
   },
   "hrv": {
     "weekly_avg": null,
-    "last_night": 55,
-    "last_night_5min": 97,
+    "last_night": 56,
+    "last_night_5min": 85,
     "status": "NONE",
-    "source_date": "2026-12-29",
-    "is_stale": true
+    "source_date": "2026-12-31",
+    "is_stale": false
   },
   "body_battery": {
-    "morning": 65,
+    "morning": 78,
     "values": [
       [
-        1798585200000,
-        22
+        1798668000000,
+        12
       ],
       [
-        1798598700000,
-        36
+        1798677540000,
+        20
       ],
       [
-        1798598880000,
-        37
+        1798678260000,
+        21
       ],
       [
-        1798606800000,
-        61
+        1798688340000,
+        54
       ],
       [
-        1798621740000,
-        65
+        1798688520000,
+        55
       ],
       [
-        1798632900000,
-        39
+        1798697160000,
+        78
       ]
     ],
-    "source_date": "2026-12-30"
+    "source_date": "2026-12-31"
   },
   "training_readiness": {
-    "score": 78,
-    "level": "HIGH",
-    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN",
-    "sleep_score": null,
+    "score": 74,
+    "level": "MODERATE",
+    "feedback_long": "MOD_RT_LOW_SS_MOD",
+    "sleep_score": 77,
     "hrv_factor": 0,
-    "recovery_time_factor": 95,
+    "recovery_time_factor": 87,
     "acwr_factor": null,
-    "sleep_history_factor": 82
+    "sleep_history_factor": 86
   },
   "stress": {
-    "avg": 34
+    "avg": 15
   },
-  "resting_hr": 52.0,
+  "resting_hr": 50.0,
   "vo2_max": 46.4,
-  "steps": 9513,
-  "active_calories": 475.0,
-  "total_calories": 2912.0,
-  "spo2_avg": 95.0,
-  "last_activity": {},
-  "activities": []
+  "steps": 12601,
+  "active_calories": 1284.0,
+  "total_calories": 3721.0,
+  "spo2_avg": 97.0,
+  "last_activity": {
+    "type": "hiit",
+    "name": "HIIT",
+    "start_time": "2026-12-30 19:01:20",
+    "duration_seconds": 3776.221923828125,
+    "distance_meters": 0.0,
+    "avg_hr": 148.0,
+    "max_hr": 188.0,
+    "calories": 821.0,
+    "training_load": 119.39140319824219,
+    "avg_pace": 0.0,
+    "hr_zones": []
+  },
+  "activities": [
+    {
+      "type": "hiit",
+      "name": "HIIT",
+      "start_time": "2026-12-30 19:01:20",
+      "duration_seconds": 3776.221923828125,
+      "distance_meters": 0.0,
+      "avg_hr": 148.0,
+      "max_hr": 188.0,
+      "calories": 821.0,
+      "training_load": 119.39140319824219,
+      "avg_pace": 0.0,
+      "hr_zones": []
+    }
+  ]
 }
