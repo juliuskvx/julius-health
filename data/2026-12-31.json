@@ -52,12 +52,12 @@
     "source_date": "2026-12-31"
   },
   "training_readiness": {
-    "score": 74,
-    "level": "MODERATE",
-    "feedback_long": "MOD_RT_LOW_SS_MOD",
+    "score": 75,
+    "level": "HIGH",
+    "feedback_long": "HIGH_RT_HIGHEST_SS_AVAILABLE",
     "sleep_score": 77,
     "hrv_factor": 0,
-    "recovery_time_factor": 87,
+    "recovery_time_factor": 90,
     "acwr_factor": null,
     "sleep_history_factor": 86
   },
