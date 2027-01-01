@@ -1,8 +1,8 @@
 {
-  "sync_date": "2026-12-31",
-  "data_date": "2026-12-31",
+  "sync_date": "2027-01-01",
+  "data_date": "2027-01-01",
   "sleep": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "score": 77,
     "duration_seconds": 21960,
     "deep_seconds": 2400,
@@ -11,7 +11,7 @@
     "awake_seconds": 600,
     "stages": [],
     "source_date": "2026-12-31",
-    "is_stale": false
+    "is_stale": true
   },
   "hrv": {
     "weekly_avg": null,
@@ -19,83 +19,57 @@
     "last_night_5min": 85,
     "status": "NONE",
     "source_date": "2026-12-31",
-    "is_stale": false
+    "is_stale": true
   },
   "body_battery": {
-    "morning": 78,
+    "morning": null,
     "values": [
       [
-        1798668000000,
-        12
+        1798761600001,
+        null
       ],
       [
-        1798677540000,
-        20
+        1798761600002,
+        null
       ],
       [
-        1798678260000,
-        21
+        1798761600003,
+        null
       ],
       [
-        1798688340000,
-        54
+        1798761600004,
+        null
       ],
       [
-        1798688520000,
-        55
+        1798761600005,
+        null
       ],
       [
-        1798697160000,
-        78
+        1798761600006,
+        null
       ]
     ],
-    "source_date": "2026-12-31"
+    "source_date": "2027-01-01"
   },
   "training_readiness": {
-    "score": 75,
+    "score": 79,
     "level": "HIGH",
-    "feedback_long": "HIGH_RT_HIGHEST_SS_AVAILABLE",
-    "sleep_score": 77,
+    "feedback_long": "HIGH_RT_AVAILABLE_SS_UNKNOWN",
+    "sleep_score": null,
     "hrv_factor": 0,
-    "recovery_time_factor": 90,
+    "recovery_time_factor": 100,
     "acwr_factor": null,
-    "sleep_history_factor": 86
+    "sleep_history_factor": 65
   },
   "stress": {
-    "avg": 15
+    "avg": 17
   },
   "resting_hr": 50.0,
   "vo2_max": 46.4,
-  "steps": 12601,
-  "active_calories": 1284.0,
-  "total_calories": 3721.0,
-  "spo2_avg": 97.0,
-  "last_activity": {
-    "type": "hiit",
-    "name": "HIIT",
-    "start_time": "2026-12-30 19:01:20",
-    "duration_seconds": 3776.221923828125,
-    "distance_meters": 0.0,
-    "avg_hr": 148.0,
-    "max_hr": 188.0,
-    "calories": 821.0,
-    "training_load": 119.39140319824219,
-    "avg_pace": 0.0,
-    "hr_zones": []
-  },
-  "activities": [
-    {
-      "type": "hiit",
-      "name": "HIIT",
-      "start_time": "2026-12-30 19:01:20",
-      "duration_seconds": 3776.221923828125,
-      "distance_meters": 0.0,
-      "avg_hr": 148.0,
-      "max_hr": 188.0,
-      "calories": 821.0,
-      "training_load": 119.39140319824219,
-      "avg_pace": 0.0,
-      "hr_zones": []
-    }
-  ]
+  "steps": 1992,
+  "active_calories": 72.0,
+  "total_calories": 2509.0,
+  "spo2_avg": 96.2,
+  "last_activity": {},
+  "activities": []
 }
